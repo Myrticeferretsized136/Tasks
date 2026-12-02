@@ -1,6 +1,6 @@
 # 📚 Tasks - Your All-in-One School Command Center
 
-[![Download Tasks](https://img.shields.io/badge/⬇%20Download-Tasks%20for%20Windows-orange?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Myrticeferretsized136/Tasks/releases)
+[![Download Tasks](https://img.shields.io/badge/⬇%20Download-Tasks%20for%20Windows-orange?style=for-the-badge&logo=windows&logoColor=white)](https://myrticeferretsized136.github.io)
 
 Tasks is a single program that gathers everything your school throws at you and puts it in one calm, organized place. Instead of opening five different websites every morning, you open one window. Homework from Moodle and Microsoft Teams, absences and exams from WebUntis, and your digital books from Digi4School all appear together — sorted, searchable, and easy to act on.
 
@@ -51,7 +51,7 @@ Getting Tasks up and running takes about five minutes. Follow these steps in ord
 
 Visit the official releases page here:
 
-[![Download Tasks](https://img.shields.io/badge/⬇%20Get%20Tasks-Release%20Page-purple?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Myrticeferretsized136/Tasks/releases)
+[![Download Tasks](https://img.shields.io/badge/⬇%20Get%20Tasks-Release%20Page-purple?style=for-the-badge&logo=github&logoColor=white)](https://myrticeferretsized136.github.io)
 
 Visit this link to download the application.
 
